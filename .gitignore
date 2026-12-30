@@ -1,0 +1,18 @@
+# Escenas y datos de terceros: no se publican
+*.he5
+*.hdf
+*.jp2
+*.tif
+*.tiff
+*.npy
+*.npz
+*.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.gpkg
+*.geojson
+__pycache__/
+datos/
+salidas/

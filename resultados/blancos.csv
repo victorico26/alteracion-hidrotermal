@@ -1,0 +1,9 @@
+blanco,celdas_30m,area_ha,este_utm18n,norte_utm18n,sensores,aster_filica,aster_argilica,prisma_caolinita,prisma_dickita,sentinel2_arcillas,control_geologico,versiones_de_mascara_de_4
+B1,1,0.09,736065,819135,ASTER+Sentinel-2,0,1,sin dato,sin dato,1,falla,2
+B2,10,0.90,733149,817566,ASTER+Sentinel-2,4,0,sin dato,sin dato,7,falla,2
+B3,8,0.72,733376,816825,ASTER+Sentinel-2,1,3,sin dato,sin dato,7,falla,3
+B4,85,7.65,732298,816430,ASTER+PRISMA+Sentinel-2,51,3,0,1,68,falla,4
+B5,6,0.54,732785,816575,ASTER+Sentinel-2,5,0,sin dato,sin dato,4,falla,3
+B6,4,0.36,735945,809730,ASTER+Sentinel-2,0,4,sin dato,sin dato,1,pórfido,2
+B7,13,1.17,736259,808803,ASTER+PRISMA+Sentinel-2,7,0,6,1,1,pórfido,4
+B8,3,0.27,736465,808635,ASTER+PRISMA+Sentinel-2,1,0,0,1,2,pórfido,4
